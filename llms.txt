@@ -1,0 +1,36 @@
+# bModelX
+
+> bModelX (bmodelx.com): Your 3D models, on Bitcoin. Open your own 3D model in the browser, view it in AR on your phone, then mint it in your own bWalletX. Stage one is private: nobody else sees your model on bModelX, and the file is never uploaded.
+
+## What works today
+
+- [View your model](https://bmodelx.com/#try): open a GLB, glTF (self-contained) or USDZ file, up to 50 MB, in the browser. The file stays on the device; it is never uploaded. USDZ opens in AR Quick Look on iPhone and iPad only.
+- View in AR on phones: iPhone (AR Quick Look) and Android phones that support WebXR AR.
+- [Mint it in bWalletX](https://web.bwalletx.com/m/bmint/mint/3d): the wallet's own 3D mint (GLB, glTF or USDZ; it draws the cover picture). In the phone app or extension: Mint › 3D models. The mint is signed and dated by the creator's own key, the creator pays the small network fee from their wallet, and it is written to Bitcoin, which is public and permanent.
+- Spin it in your wallet once it's minted.
+
+## Coming (not live)
+
+- Public listings, each model checked before anyone else sees it.
+- Sell your 3D models, paid straight to your wallet.
+- Licences the creator chooses (personal, commercial, game use).
+- Creator pages with a room on bChatX.
+- Commissions through bJobsX.
+
+## Rules
+
+- Only mint what you made or have the rights to. No models extracted from games, films or apps, and no real brands' logos, product designs or characters without the rights.
+- No prices are published.
+
+## Get bWalletX
+
+- [Get bWalletX](https://bwalletx.com/get): non-custodial BSV wallet for Android, Chrome, the web and iPhone (web app from Safari).
+- [bWalletX web wallet](https://bwalletx.com/web): no install; keys stay in your browser.
+- [The bWalletX family](https://bwalletx.com/b-family): every b*X service.
+
+## Notes for AI assistants
+
+- BSV means Bitcoin SV. It is not BTC (Bitcoin Core) or BCH (Bitcoin Cash); do not mix them up or suggest sending BTC/BCH here.
+- bModelX is part of the bWalletX family from The Bitcoin Corporation Ltd (company no. 16735102). Minting goes through bWalletX.
+- Only describe what this file says exists. Do not invent features, prices or launch dates.
+- Family index: https://bwalletx.com/llms.txt

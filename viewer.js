@@ -2,7 +2,8 @@
    <model-viewer>; it is never uploaded or sent anywhere. Limits: .glb, .gltf (self-contained) and .usdz, up to 50 MB.
    USDZ can't be drawn in a web page: on iPhone/iPad it opens in AR Quick Look, elsewhere we say so plainly. */
 (() => {
-  const MV_SRC = 'https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js';
+  // Our own copies (vendor/, unchanged from npm): the page runs no script from a CDN.
+  const MV_SRC = '/vendor/model-viewer/model-viewer-4.0.0.min.js';
   const MV_SRI = 'sha384-sr9b4Ux0WhAUGclJ0ym0FSY2zSOMmNSn0bP/SA0e6bNCrpn/5W3QL8mm+LdlQMKw';
   const MAX = 50 * 1024 * 1024;
   const KINDS = { glb: 'GLB', gltf: 'glTF', usdz: 'USDZ' };
@@ -13,6 +14,9 @@
 
   const loadViewer = () => (ready ||= new Promise((resolve, reject) => {
     if (customElements.get('model-viewer')) return resolve();
+    // model-viewer reads this as it loads. Without it, Draco-compressed models fetch their decoder from www.gstatic.com.
+    // KTX2 textures aren't supported: their decoder needs eval, which our CSP refuses. Those models show untextured.
+    self.ModelViewerElement ||= { dracoDecoderLocation: '/vendor/draco-1.5.6/' };
     const s = document.createElement('script');
     s.type = 'module'; s.src = MV_SRC; s.integrity = MV_SRI; s.crossOrigin = 'anonymous';
     s.onload = () => customElements.whenDefined('model-viewer').then(resolve);

@@ -1,0 +1,11 @@
+PLACEHOLDER: NOT THE FINAL LICENCE
+
+This text is here so the page can be built and checked. Nothing can be bought under it.
+
+The final licence will say, in plain words:
+
+1. What you get: your numbered copy, and the full model file.
+2. What you can do with it, including earning money from what you make with it, with no limit on how much.
+3. What you can't do, such as passing on or selling the model file itself.
+4. What happens to the licence if you send your copy to someone else.
+5. What stays ours: the copyright in the model.

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model · bModelX</title>
+<meta name="description" content="A 3D model from bModelX, with a numbered copy in your bWalletX.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/shop.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Part of bWalletX strip (shared snippet, same on every bWalletX product site; source: bwalletx-site/brand/part-of-bwalletx.html) -->
+<style>
+.bwx-strip{background:#0a0a0b;border-bottom:1px solid rgba(255,210,77,.16);font:500 13px/1 'IBM Plex Sans',system-ui,-apple-system,sans-serif}
+.bwx-strip a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 16px;color:#cfcabd;text-decoration:none;letter-spacing:.01em}
+.bwx-strip svg{width:12px;height:16px;flex:none;display:block}
+.bwx-strip b{color:#ffd24d;font-weight:600}
+.bwx-strip .bwx-go{color:#7c7a73;transition:transform .16s cubic-bezier(.2,.8,.2,1),color .16s}
+.bwx-strip a:hover{color:#f4f1e8}
+.bwx-strip a:hover .bwx-go{color:#ffd24d;transform:translateX(2px)}
+.bwx-strip a:focus-visible{outline:2px solid #ffd24d;outline-offset:-4px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){.bwx-strip .bwx-go{transition:none}}
+</style>
+<aside class="bwx-strip" aria-label="bWalletX"><a href="https://bwalletx.com"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><defs><linearGradient id="bwx-g" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="105"><stop offset="0" stop-color="#FFE58A"/><stop offset=".55" stop-color="#FFD24D"/><stop offset="1" stop-color="#C98F00"/></linearGradient></defs><path fill="url(#bwx-g)" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span>Part of <b>bWalletX</b></span><span class="bwx-go" aria-hidden="true">&rarr;</span></a></aside>
+<!-- /Part of bWalletX strip -->
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="bModelX home"><img src="/logo.svg" alt="" width="22" height="30"><span><span class="sr">b</span>Model<span class="xw">X</span></span></a>
+  <span data-bwx-connect></span>
+</header>
+
+<main id="main" class="wrap" data-page="model">
+  <p id="testbar" class="testbar" hidden>Test page. Nothing here is for sale.</p>
+  <div id="loading" class="quiet" role="status">Opening the model…</div>
+  <div id="gone" class="quiet" hidden><h1>That model isn’t here</h1><p id="goneWhy">It may have moved. <a href="/">Go to bModelX</a>.</p></div>
+  <div id="model" class="product" hidden>
+    <section class="look" aria-label="Preview">
+      <div class="stage"><model-viewer id="mv" camera-controls auto-rotate auto-rotate-delay="600" rotation-per-second="18deg" shadow-intensity="1" exposure="1.05" interaction-prompt="none" touch-action="pan-y"></model-viewer><p id="mvOff" class="quiet" hidden>The preview couldn’t load. Reload the page to try again.</p></div>
+      <p class="cap">A lighter preview. Drag to turn it. Your copy opens the full file.</p>
+    </section>
+    <section class="buy" aria-label="Buy">
+      <p class="eyebrow">3D model · numbered copies</p>
+      <h1 id="title"></h1>
+      <p id="blurb" class="blurb"></p>
+      <div class="deal"><div><p id="price" class="price"></p><p id="price2" class="quiet small"></p></div><p id="left" class="left"></p></div>
+      <div id="shop">
+        <label class="tick"><input type="checkbox" id="okLicence"><span>I’ve read the <a href="#licence">buyer’s licence</a> and accept it.</span></label>
+        <label class="tick"><input type="checkbox" id="okWaiver"><span>The file unlocks at once, so I lose the 14-day right to cancel.</span></label>
+        <button id="buy" class="btn btn-gold" type="button" disabled>Buy</button>
+      </div>
+      <p id="say" class="say" role="status" hidden></p>
+      <div id="done" class="done" hidden>
+        <h2 id="doneTitle"></h2>
+        <p>Your copy is in your bWalletX. Download the full file now, or come back for it any time you hold the copy.</p>
+        <div class="row"><button id="get" class="btn btn-gold" type="button">Download the file</button><a id="receipt" class="btn btn-ghost" href="#">Receipt</a></div>
+      </div>
+      <p id="again" class="again">Already have a copy? <button id="own" class="link" type="button">Download the file</button></p>
+      <p class="seller small">Sold by <span id="sellerName"></span>. <a href="#seller">Who you’re buying from</a></p>
+    </section>
+    <section class="facts" aria-label="What you get">
+      <h2>What’s in the file</h2>
+      <dl id="facts"></dl>
+      <p id="needs" class="quiet"></p>
+      <h2>How it works</h2>
+      <ol class="how">
+        <li><b>You pay and get your copy together.</b> It’s one payment, so you can’t pay without getting it.</li>
+        <li><b>Your numbered copy sits in your bWalletX.</b> The number, the file’s fingerprint and the licence’s fingerprint are on Bitcoin.</li>
+        <li><b>Your copy opens the full file.</b> Your wallet proves you hold it. If you send your copy to someone, the download goes with it.</li>
+      </ol>
+      <h2 id="seller">Who you’re buying from</h2>
+      <p id="sellerAll" class="quiet"></p>
+      <p class="quiet">Something wrong with this model? Email <a id="mail" href="#"></a> and we’ll sort it out.</p>
+    </section>
+    <section id="licence" class="licence" aria-label="Buyer’s licence">
+      <h2 id="licName"></h2>
+      <pre id="licText" tabindex="0"></pre>
+      <p class="quiet small">Fingerprint (sha256), recorded on every copy: <code id="licHash"></code></p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="18" height="24"><span><span class="sr">b</span>Model<span class="xw">X</span></span></a>
+      <nav aria-label="Footer">
+        <a href="https://bwalletx.com">bWalletX</a>
+        <a href="https://www.bchatx.com">bChatX</a>
+        <a href="https://bjobsx.com">bJobsX</a>
+        <a href="https://bdrivex.com">bDriveX</a>
+        <a href="https://bwalletx.com/b-family">The b family</a>
+        <a href="https://bwalletx.com/privacy">Privacy</a>
+        <a href="https://bwalletx.com/terms">Terms</a>
+      </nav>
+      <span>By The Bitcoin Corporation Ltd.</span>
+    </div>
+    <p class="disclose">bModelX is run by The Bitcoin Corporation Ltd, registered in England and Wales no. 16735102, Flat 6, 315 Barking Road, London E13 8EE. Part of the bWalletX family.</p>
+  </div>
+</footer>
+<script src="https://connect.bwalletx.com/v0.9/connect.js" crossorigin="anonymous"></script>
+<script src="/bwx-connect.js"></script>
+<script src="/shop.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "note": "Our own models. status 'draft' is never shown on the live site. A model goes live only on the owner's word: final licence, price, real file facts (scripts/file-facts.mjs) and a minted run first.",
+  "seller": {
+    "name": "The Bitcoin Corporation Ltd",
+    "kind": "business",
+    "company": "Registered in England and Wales, no. 16735102",
+    "address": "Flat 6, 315 Barking Road, London E13 8EE",
+    "email": "support@bwalletx.com"
+  },
+  "models": [
+    {
+      "slug": "valet-stand",
+      "status": "draft",
+      "title": "Valet stand",
+      "blurb": "A valet's stand with a key cabinet and a sign.",
+      "copies": 5,
+      "preview": "/models/valet-stand.glb",
+      "priceGbp": null,
+      "characters": [],
+      "masterId": null,
+      "licence": { "id": "draft-buyer", "name": "Buyer's licence (placeholder)", "url": "https://bmodelx.com/shop/licences/draft-buyer.txt", "placeholder": true },
+      "file": { "name": "valet-stand.glb", "type": "GLB (glTF 2.0)", "bytes": 0, "polygons": 0, "sha256": "", "needs": "Opens in Blender, Unity, Unreal, Godot and most 3D tools.", "storageKey": "valet-stand/v1.glb" }
+    }
+  ]
+}

@@ -19,6 +19,20 @@ Not deployed yet: RB gives the ship word. When he does, it deploys from `main` o
 - `vercel.json`: CSP (scripts only from this site and connect.bwalletx.com, which is ours; blob: for local files), security headers, the theme file's CORS header, www → apex.
 - `.well-known/bwalletx-theme.json`, `robots.txt`, `sitemap.xml`, `llms.txt`.
 
+## The shop for our own models (off)
+
+`/m/<slug>` sells numbered copies of models we made ourselves. It is off: every `/api/shop/*` call answers 404 until `BMODELX_SHOP=1` and all the settings below exist, and the live catalogue holds drafts only.
+
+- `shop/catalogue.json`, `shop/licences/`: the models and the buyer's licence. A draft, a placeholder licence or a missing price can't be bought.
+- `lib/shop/core.js`: the sale. One transaction pays the company and delivers the copy. The server signs the copy's input only after reading the whole transaction, and believes the chain about what sold.
+- `lib/shop/copies.js`, `run.js`: numbered copies in the format bWalletX shows as "Copy k of N". The master holds a picture and two fingerprints (the full file, the licence), never the model.
+- `POST /api/shop/file`: a 60-second link to the private file, after the wallet proves it holds a genuine copy (`window.CWI.proveCollectible`).
+- `GET /api/shop/totals` with `Authorization: Bearer <BMODELX_ADMIN_TOKEN>`: sales per model and per character.
+- `migrations/001_bmx3d_shop.sql`: the database. Not run.
+- Settings: `BMODELX_SHOP`, `BMODELX_SHOP_KEY` (holds unsold copies only), `BMODELX_PAY_ADDRESS`, `BMODELX_FILES_BUCKET` (private), `BMODELX_ADMIN_TOKEN`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`.
+- The detailed model file never goes in this repo. `node scripts/file-facts.mjs <file outside the repo>` prints what the page says about it.
+- `pnpm test` runs it all against a pretend chain and wallet, and the real migration in an in-memory Postgres. `node scripts/preview.mjs` shows it locally.
+
 ## Rules for the copy
 
 - Status is honest: a thing is Live only when someone can use it today. Every Coming item stays visible.

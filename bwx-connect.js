@@ -169,7 +169,8 @@
   addEventListener('storage', (e) => {
     if (busy || (e.key !== STORE && e.key !== null)) return;
     const s = saved();
-    if (!(s && s.via === via && (s.key === key || !s.key))) follow(true);
+    if (!s) { if (via !== null) off(); return; } // its pairing may still be stored, while that tab says goodbye to the wallet
+    if (s.via !== via || (s.key && s.key !== key)) follow(true);
   });
   // Back on this page, perhaps from bWalletX: a phone that hasn't said its key can answer now.
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && via && !key) learn(wallet, via, SETTLE); });

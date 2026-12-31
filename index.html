@@ -169,7 +169,25 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
 <style>
 /* The top of the page, in the family style (as bmoneyx.com PR #10, from bofficex-menu/hero/build.py). */
 .bh{--c:#ffd24d;--l:#ffe58a;--k:#1a1300;--h:'Space Grotesk',system-ui,sans-serif;position:relative;overflow:hidden;isolation:isolate;padding:0;background:#000;border:0;border-bottom:1px solid #1c1d21}
-.bh-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:70px 24px 104px;box-sizing:border-box}
+.mc{--c:#ffd24d;--h:'Space Grotesk',system-ui,sans-serif;position:relative;z-index:2;max-width:1240px;margin:-84px auto 0;padding:0 24px;border:0;box-sizing:border-box}
+section.mc{padding-top:0;padding-bottom:0;border-top:0}
+.mc .mc-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-radius:28px;overflow:hidden;background:radial-gradient(120% 90% at 30% 70%,#2a2208 0%,#0c0c0e 60%);box-shadow:0 0 0 1px #2c2a22,0 40px 90px -30px rgba(255,210,77,.35)}
+.mc model-viewer{position:relative;inset:auto;display:block;width:100%;height:440px;background:transparent;--poster-color:transparent}
+.mc-side{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:32px 32px 28px;min-width:0}
+.mc-k{margin:0;color:var(--c);font:700 13px/1 var(--h);letter-spacing:.12em;text-transform:uppercase}
+.mc-side h2{margin:0;color:#fff;font:700 clamp(28px,3vw,40px)/1.05 var(--h);letter-spacing:-.03em}
+.mc-side p{margin:0;color:#cfccc2;font-size:16px;line-height:1.55;min-height:3.1em}
+.mc-ctl{display:flex;align-items:center;gap:10px;margin-top:4px}
+.mc-ctl button{width:44px;height:44px;border-radius:50%;border:0;background:#1b1c20;color:#fff;font-size:20px;cursor:pointer;box-shadow:inset 0 0 0 1px #3a3830}.mc-ctl button:hover{background:#2a2b30}
+.mc-ctl a{margin-left:auto;color:var(--c);font:700 15px/1 var(--h);text-decoration:none}.mc-ctl a:hover{text-decoration:underline}
+.mc-track{grid-column:1/-1;display:flex;gap:10px;margin:0;padding:14px 18px 18px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-top:1px solid #23221d}.mc-track::-webkit-scrollbar{display:none}
+.mc-track li{flex:none;scroll-snap-align:center}
+.mc-track button{display:flex;flex-direction:column;align-items:center;gap:6px;width:118px;padding:8px;border:0;border-radius:16px;background:#121215;color:#bdbab0;font:600 12.5px/1.2 var(--h);cursor:pointer;box-shadow:inset 0 0 0 1px #24231f;transition:transform .2s,box-shadow .2s}
+.mc-track button:hover{transform:translateY(-3px)}.mc-track button[aria-current=true]{color:#fff;box-shadow:inset 0 0 0 2px var(--c)}
+.mc-track img{width:100px;height:100px;object-fit:contain}
+.mc button:focus-visible,.mc a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:820px){.mc{margin-top:-56px;padding:0 12px}.mc .mc-in{grid-template-columns:1fr;border-radius:22px}.mc model-viewer{height:300px}.mc-side{padding:4px 20px 18px}.mc-track button{width:96px}.mc-track img{width:80px;height:80px}}
+.bh-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:70px 24px 150px;box-sizing:border-box}
 .bh h1{display:flex;align-items:baseline;margin:0;max-width:none;color:var(--c);font:700 clamp(76px,11.3vw,151px)/.86 var(--h);letter-spacing:-.055em;text-transform:none;white-space:nowrap}
 .bh h1 svg{flex:none;width:auto;height:1.07em;margin-right:.03em;translate:0 .1em}
 .bh h1 span{display:block;padding:0 .06em .16em 0;margin-bottom:-.16em;background:linear-gradient(100deg,var(--c) 18%,var(--l) 68%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
@@ -205,6 +223,7 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
   <a class="brand" href="/" aria-label="bModelX home"><img src="/logo.svg" alt="" width="22" height="30"><span><span class="sr">b</span>Model<span class="xw">X</span></span></a>
   <nav class="nav-links" aria-label="Main">
     <a class="hide-s" href="#try">Try it</a>
+    <a class="hide-s" href="/scam-city">Scam City</a>
     <a class="hide-s" href="#mint">Mint</a>
     <a class="hide-s" href="#status">Status</a>
     <span data-bwx-connect></span>
@@ -228,6 +247,18 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
     <span class="chip c1"><i></i>GLB · glTF · USDZ</span>
     <span class="chip c2"><i></i>View in AR</span>
   </div></div>
+  </div>
+</section>
+<section class="mc" id="mc" aria-label="3D models made on bModelX">
+  <div class="mc-in">
+    <model-viewer id="mcmv" camera-controls auto-rotate rotation-per-second="18deg" camera-orbit="35deg 72deg 100%" interaction-prompt="none" shadow-intensity="0.8" exposure="1.05" loading="eager" alt="A Scam City 3D model"></model-viewer>
+    <div class="mc-side">
+      <p class="mc-k">Made in Scam City</p>
+      <h2 id="mcname">3D models</h2>
+      <p id="mcline">Our own models from the Scam City game. Drag to turn one.</p>
+      <div class="mc-ctl"><button type="button" id="mcprev" aria-label="Previous model">&larr;</button><button type="button" id="mcnext" aria-label="Next model">&rarr;</button><a id="mclink" href="/scam-city">See all 30 &rarr;</a></div>
+    </div>
+    <ul class="mc-track" id="mctrack"></ul>
   </div>
 </section>
 
@@ -335,6 +366,7 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
     <p class="disclose">bModelX is run by The Bitcoin Corporation Ltd, registered in England and Wales no. 16735102, Flat 6, 315 Barking Road, London E13 8EE. Part of the bWalletX family.</p>
   </div>
 </footer>
+<script src="/carousel.js"></script>
 <script src="/viewer.js"></script>
 <script src="https://connect.bwalletx.com/v0.9/connect.js" crossorigin="anonymous"></script>
 <script src="/connect-backup.js"></script>

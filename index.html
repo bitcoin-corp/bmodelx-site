@@ -178,6 +178,20 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
 .hc-t button[aria-current=true]{box-shadow:inset 0 0 0 2px #ffd24d}.hc-t img{width:100%;height:100%;object-fit:contain}
 .hc-all{margin:8px 0 0;text-align:center}.hc-all a{color:#ffd24d;font:700 14px/1 var(--h,inherit);text-decoration:none}.hc-all a:hover{text-decoration:underline}
 .hc button:focus-visible,.hc-t button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.me{--c:#ffd24d;max-width:1240px;margin:0 auto;padding:40px 24px 8px;border:0;box-sizing:border-box}
+.me[hidden]{display:none}
+.me-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.me-top h2{margin:0;color:#fff;font:700 clamp(28px,3.4vw,40px)/1.05 var(--hf);letter-spacing:-.03em;max-width:none}
+.me-top h2 b{color:var(--c)}
+.me-top p{margin:0;color:#b3b0a6;font-size:15px}
+.me-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0 0;padding:0;list-style:none}
+.me-grid a{display:block;height:100%;box-sizing:border-box;padding:22px;border-radius:20px;background:linear-gradient(160deg,#17150d,#0b0b0d 70%);border:1px solid var(--edge);color:#c9c6bc;text-decoration:none;transition:border-color .2s,transform .2s}
+.me-grid a:hover{border-color:var(--edge-gold);transform:translateY(-2px)}
+.me-grid a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.me-grid small{display:block;color:var(--c);font:700 12.5px/1 var(--hf);letter-spacing:.12em;text-transform:uppercase}
+.me-grid strong{display:block;margin:10px 0 6px;color:#fff;font:700 22px/1.15 var(--hf)}
+.me-grid span{display:block;font-size:15px;line-height:1.5}
+.me-grid em{display:inline-block;margin-top:12px;color:var(--c);font:700 14px/1 var(--hf);font-style:normal}
 .bh-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:70px 24px 104px;box-sizing:border-box}
 .bh h1{display:flex;align-items:baseline;margin:0;max-width:none;color:var(--c);font:700 clamp(76px,11.3vw,151px)/.86 var(--h);letter-spacing:-.055em;text-transform:none;white-space:nowrap}
 .bh h1 svg{flex:none;width:auto;height:1.07em;margin-right:.03em;translate:0 .1em}
@@ -247,6 +261,15 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
   </div>
 </section>
 
+<section class="me" id="me" hidden aria-labelledby="me-h">
+  <div class="me-top"><h2 id="me-h">Welcome back, <b id="mewho">you</b></h2><p>You're signed in with bWalletX.</p></div>
+  <ul class="me-grid">
+    <li><a href="/studio"><small>Studio</small><strong>Open your Studio</strong><span>Your models, jobs, agents and minting in one place.</span><em>Coming soon &rarr;</em></a></li>
+    <li><a href="https://bjobsx.com"><small>Jobs</small><strong>Find paid 3D work</strong><span>Jobs paid in bitcoin, posted on bJobsX. Bid, deliver, get paid.</span><em>See jobs on bJobsX &rarr;</em></a></li>
+    <li><a href="#try"><small>Your models</small><strong>Open a model</strong><span>Drop in a GLB, glTF or USDZ. It stays on this device.</span><em>Try it &rarr;</em></a></li>
+    <li><a href="#mint"><small>Mint</small><strong>Put a model on Bitcoin</strong><span>Mint it in your own bWalletX, signed with your key.</span><em>How minting works &rarr;</em></a></li>
+  </ul>
+</section>
 <section id="try">
   <div class="wrap">
     <p class="kicker">Try it</p>
@@ -352,6 +375,7 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
   </div>
 </footer>
 <script src="/carousel.js"></script>
+<script src="/me.js"></script>
 <script src="/viewer.js"></script>
 <script src="https://connect.bwalletx.com/v0.9/connect.js" crossorigin="anonymous"></script>
 <script src="/connect-backup.js"></script>

@@ -1,4 +1,4 @@
-/* Home-page carousel of our own Scam City models (view only, nothing uploaded). One live viewer; the rest are pictures. */
+/* Home-page carousel of featured client models (view only, nothing uploaded). One live viewer; the rest are pictures. */
 (() => {
   const MV_SRC = '/vendor/model-viewer/model-viewer-4.0.0.min.js';
   const MV_SRI = 'sha384-sr9b4Ux0WhAUGclJ0ym0FSY2zSOMmNSn0bP/SA0e6bNCrpn/5W3QL8mm+LdlQMKw';
@@ -18,7 +18,7 @@
   let list = [], at = 0, timer = null, paused = false;
   const show = (i, scroll) => {
     at = (i + list.length) % list.length; const m = list[at];
-    mv.src = m.file; mv.poster = m.poster; mv.alt = m.name + ', a Scam City 3D model';
+    mv.src = m.file; mv.poster = m.poster; mv.alt = m.name + ', a 3D model';
     name.textContent = m.name; line.textContent = m.line; link.href = '/scam-city#' + m.id;
     track.querySelectorAll('button').forEach((b, j) => b.setAttribute('aria-current', String(j === at)));
     if (scroll) { const b = track.children[at]; track.scrollTo({ left: b.offsetLeft - (track.clientWidth - b.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' }); }

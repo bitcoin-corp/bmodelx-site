@@ -12,7 +12,6 @@
   const mv = $('scmv'), grid = $('scgrid'), filter = $('scfilter');
   let models = [], group = 'All';
   const show = (m, push) => {
-    mv.dataset.tex = m.tex || '';
     mv.src = m.file; mv.alt = m.name + ', a Scam City 3D model';
     $('scname').textContent = m.name; $('scline').textContent = m.line; $('sctag').textContent = m.group;
     for (const b of grid.querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.id === m.id));
@@ -30,11 +29,6 @@
       li.appendChild(b); grid.appendChild(li);
     }
   };
-  // Some vehicles get their paint from a separate texture, as in the game.
-  mv.addEventListener('load', async () => {
-    const t = mv.dataset.tex; if (!t || !mv.model) return;
-    try { const tex = await mv.createTexture(t); for (const mat of mv.model.materials) mat.pbrMetallicRoughness.baseColorTexture.setTexture(tex); } catch {}
-  });
   fetch('/models/scam-city/models.json').then((r) => r.json()).then((d) => {
     models = d.models;
     for (const g of ['All', ...new Set(models.map((m) => m.group))]) {

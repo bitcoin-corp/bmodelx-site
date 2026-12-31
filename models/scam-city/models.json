@@ -136,8 +136,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/bus.glb",
    "poster": "/models/scam-city/posters/bus.webp",
-   "kb": 83,
-   "tex": "/models/scam-city/bus-t0.webp"
+   "kb": 83
   },
   {
    "id": "boxtruck",
@@ -146,8 +145,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/boxtruck.glb",
    "poster": "/models/scam-city/posters/boxtruck.webp",
-   "kb": 94,
-   "tex": "/models/scam-city/boxtruck-t0.webp"
+   "kb": 94
   },
   {
    "id": "van",
@@ -156,8 +154,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/van.glb",
    "poster": "/models/scam-city/posters/van.webp",
-   "kb": 77,
-   "tex": "/models/scam-city/van-t0.webp"
+   "kb": 77
   },
   {
    "id": "semi",
@@ -166,8 +163,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/semi.glb",
    "poster": "/models/scam-city/posters/semi.webp",
-   "kb": 88,
-   "tex": "/models/scam-city/semi-t0.webp"
+   "kb": 88
   },
   {
    "id": "semitrailer",
@@ -176,8 +172,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/semitrailer.glb",
    "poster": "/models/scam-city/posters/semitrailer.webp",
-   "kb": 25,
-   "tex": "/models/scam-city/semitrailer-t0.webp"
+   "kb": 25
   },
   {
    "id": "towtruck",
@@ -186,8 +181,7 @@
    "group": "Vehicles",
    "file": "/models/scam-city/towtruck.glb",
    "poster": "/models/scam-city/posters/towtruck.webp",
-   "kb": 613,
-   "tex": "/models/scam-city/towtruck-t0.webp"
+   "kb": 613
   },
   {
    "id": "airliner",

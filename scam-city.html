@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Made in Scam City · bModelX</title>
+<meta name="description" content="Made in Scam City: 3D models made for the Scam City game and owned by The Bitcoin Corporation Ltd. Turn them in your browser and view them in AR. View only for now.">
+<link rel="canonical" href="https://bmodelx.com/scam-city">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bmodelx.com/scam-city">
+<meta property="og:site_name" content="bModelX">
+<meta property="og:title" content="Made in Scam City · bModelX">
+<meta property="og:description" content="Open your 3D model in the browser, view it in AR, and mint it in your own bWalletX. Your file never leaves your device.">
+<meta property="og:image" content="https://bmodelx.com/og-bmodelx-v1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="bModelX: Your 3D models, on Bitcoin. 3D models in your wallet. A gold low-poly gem beside a gold Try your model button, at bmodelx.com.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@bWalletX">
+<meta name="twitter:title" content="Made in Scam City · bModelX">
+<meta name="twitter:description" content="Open your 3D model in the browser, view it in AR, and mint it in your own bWalletX. Your file never leaves your device.">
+<meta name="twitter:image" content="https://bmodelx.com/og-bmodelx-v1.png">
+<meta name="twitter:image:alt" content="bModelX: Your 3D models, on Bitcoin. 3D models in your wallet. A gold low-poly gem beside a gold Try your model button, at bmodelx.com.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#000;--ink:#f4f1e8;--muted:#a9a69c;--dim:#7c7a73;
+  --gold:#f5b800;--gold-hi:#ffd24d;--gold-lo:#c98f00;
+  --ac:#ffd24d;
+  --card:#0d0e11;--edge:#1f2127;--edge-gold:rgba(255,210,77,.28);
+  --grad:linear-gradient(180deg,#ffe58a,#ffd24d 55%,#c98f00);
+  --r:18px;--hf:'Space Grotesk',system-ui,sans-serif;--bf:'IBM Plex Sans',system-ui,sans-serif;--mf:'IBM Plex Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--bf)}
+a{color:var(--gold-hi);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+h1,h2,h3,h4{font-family:var(--hf);letter-spacing:-.025em;margin:0;text-wrap:balance}
+p{text-wrap:pretty}
+.gold{color:var(--gold-hi)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:var(--gold);color:#000;padding:8px 14px;border-radius:8px;font-weight:600}
+.skip:focus{left:8px}
+
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:700 21px/1 var(--hf);letter-spacing:-.02em}
+.brand img{display:block}
+.xw{color:var(--ac)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:15px}
+.nav-links a:hover{color:var(--ink)}
+@media (max-width:760px){.nav-links .hide-s{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px/1 var(--hf);text-decoration:none;border:0;cursor:pointer;transition:transform .16s var(--ease),box-shadow .16s var(--ease),border-color .16s}
+.btn-gold{background:var(--grad);color:#000;box-shadow:0 0 0 1px rgba(255,210,77,.35),0 10px 30px -10px rgba(245,184,0,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(255,210,77,.5),0 14px 36px -10px rgba(245,184,0,.75),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-gold:active{transform:none}
+.btn-ghost{color:var(--ink);background:transparent;border:1px solid var(--edge)}
+.btn-ghost:hover{border-color:var(--edge-gold)}
+.btn-sm{min-height:40px;padding:0 16px;font-size:15px}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 16px 88px}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,210,77,.06) 39px 40px);-webkit-mask-image:radial-gradient(70% 80% at 85% 45%,#000,transparent);mask-image:radial-gradient(70% 80% at 85% 45%,#000,transparent)}
+.eyebrow{font:500 13px/1.4 var(--hf);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 20px}
+.hero h1{font-size:clamp(60px,10vw,124px);line-height:.96;letter-spacing:-.045em;font-weight:700}
+.hero h1 .hbl{display:inline-block;height:.95em;width:auto;vertical-align:-.03em;margin-right:.04em}
+.hero .tagline{margin:22px 0 0;font:600 clamp(26px,3.4vw,36px)/1.15 var(--hf);letter-spacing:-.025em;max-width:560px}
+.hero .tagline span{color:var(--gold-hi)}
+.lede{font-size:18px;color:var(--muted);max-width:540px;margin:18px 0 32px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hint{margin:18px 0 0;font-size:14px;color:var(--dim);max-width:520px}
+@media (max-width:900px){.hero{grid-template-columns:1fr;gap:28px;padding:28px 16px 64px}}
+
+.stage{position:relative;justify-self:center;width:100%;max-width:440px;aspect-ratio:1/1;display:grid;place-items:center}
+.stage::before{content:"";position:absolute;inset:4%;z-index:-1;background:radial-gradient(closest-side,rgba(245,184,0,.22),transparent 72%)}
+.orbit{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.gem{width:68%;height:auto;filter:drop-shadow(0 30px 40px rgba(245,184,0,.25));animation:float 6s ease-in-out infinite}
+.chip{position:absolute;display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:999px;background:rgba(13,14,17,.88);border:1px solid var(--edge-gold);font:600 13px/1 var(--hf);color:var(--ink);white-space:nowrap;backdrop-filter:blur(6px)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--gold-hi);display:block}
+.chip.c1{left:0;top:16%}
+.chip.c2{right:0;bottom:16%}
+@keyframes float{0%,100%{transform:translateY(-6px) rotate(-2deg)}50%{transform:translateY(8px) rotate(2deg)}}
+@media (max-width:900px){.stage{max-width:340px}}
+@media (prefers-reduced-motion:reduce){.gem{animation:none}html{scroll-behavior:auto}}
+
+section{padding:88px 0;border-top:1px solid #121317;scroll-margin-top:8px}
+.kicker{font:500 13px/1 var(--hf);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.04;max-width:780px}
+.sub{color:var(--muted);font-size:18px;max-width:660px;margin:18px 0 0}
+.local{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;color:var(--ink);font-size:15px;max-width:660px}
+.local svg{flex:none;width:18px;height:18px;margin-top:3px}
+.tag{display:inline-block;font:600 11px/1 var(--hf);letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.tag.live{background:var(--gold);color:#000}
+.tag.soon{border:1px solid #4a4840;color:var(--muted)}
+
+/* Viewer */
+.viewer{margin-top:36px;background:var(--card);border:1px solid var(--edge);border-radius:24px;overflow:hidden}
+.vbox{position:relative;height:clamp(340px,62vh,560px);background:radial-gradient(80% 90% at 50% 40%,#17140b,#08090b 70%)}
+@media (max-width:620px){.vbox{height:auto;aspect-ratio:1/1}}
+.drop{position:absolute;inset:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;border:1.5px dashed #3a3a3a;border-radius:16px;transition:border-color .16s,background .16s}
+.drop.over{border-color:var(--gold-hi);background:rgba(255,210,77,.05)}
+.drop .di{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:rgba(245,184,0,.08);border:1px solid var(--edge-gold)}
+.drop .di svg{width:28px;height:28px}
+.drop h3{font-size:22px}
+.drop p{margin:0;color:var(--muted);font-size:15px}
+.drop .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:4px}
+.drop .fmt{font:500 13px/1.4 var(--mf);color:var(--dim);text-wrap:balance}
+.pick{position:relative}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;font-size:0}
+.pick:focus-within{outline:2px solid var(--gold-hi);outline-offset:3px}
+model-viewer{position:absolute;inset:0;width:100%;height:100%;background:transparent;--poster-color:transparent;--progress-bar-color:#ffd24d;--progress-bar-height:3px}
+.ar-btn{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#000;font:600 15px/1 var(--hf);cursor:pointer;box-shadow:0 10px 30px -10px rgba(245,184,0,.6)}
+.ar-btn svg{width:18px;height:18px}
+.panel{position:absolute;inset:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px}
+.panel h3{font-size:22px;max-width:460px}
+.panel p{margin:0;color:var(--muted);max-width:460px;font-size:15px}
+.panel .gemsm{width:96px;height:auto;opacity:.9}
+.busy{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:500 14px/1 var(--mf);color:var(--muted)}
+.vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;padding:14px 16px;border-top:1px solid var(--edge)}
+.finfo{display:flex;align-items:center;gap:12px;min-width:0;flex:1 1 260px}
+.finfo .fi{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(245,184,0,.08);border:1px solid var(--edge-gold)}
+.finfo .fi svg{width:18px;height:18px}
+.finfo b{display:block;font:600 15px/1.3 var(--hf);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.finfo small{display:block;font:500 13px/1.3 var(--mf);color:var(--dim)}
+.finfo span{min-width:0}
+.vbar .acts{display:flex;flex-wrap:wrap;gap:8px}
+.msg{margin:0;padding:12px 16px;border-bottom:1px solid var(--edge);color:#ffb4a8;background:rgba(255,90,79,.06);font-size:15px}
+.msg.info{color:var(--muted);background:transparent}
+[hidden]{display:none!important}
+
+/* Mint */
+.mint{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start;margin-top:8px}
+@media (max-width:860px){.mint{grid-template-columns:1fr;gap:32px}}
+.where{margin:16px 0 0;color:var(--muted);font-size:15px}
+.where b{color:var(--ink);font-weight:500}
+.does{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.does li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--edge);border-radius:16px;background:var(--card)}
+.does .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(245,184,0,.08);border:1px solid var(--edge-gold)}
+.does .ic svg{width:20px;height:20px}
+.does b{display:block;font:600 17px/1.3 var(--hf);color:var(--ink)}
+.does p{margin:3px 0 0;color:var(--muted);font-size:15px}
+.note{margin:32px 0 0;padding:20px 22px;border-left:2px solid var(--gold);background:linear-gradient(90deg,rgba(245,184,0,.08),transparent);border-radius:0 12px 12px 0;color:var(--muted);max-width:780px}
+.note b{display:block;color:var(--ink);font:600 17px/1.3 var(--hf);margin-bottom:4px}
+
+/* Status */
+.status{list-style:none;padding:0;margin:40px 0 0;max-width:820px;border-top:1px solid var(--edge)}
+.status li{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--edge);align-items:start}
+.status li .tag{justify-self:start;margin-top:4px}
+.status li p{margin:0;color:var(--muted)}
+.status li p b{color:var(--ink);font-weight:500}
+
+footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:14px 18px}
+.foot nav a{color:var(--muted);text-decoration:none}
+.foot nav a:hover{color:var(--ink)}
+.disclose{margin:24px 0 0;color:var(--dim);font-size:13px;max-width:760px}
+</style>
+<style>
+.sc{max-width:1240px;margin:0 auto;padding:56px 24px 80px}
+.sc-top h1{font:700 clamp(44px,7vw,92px)/.92 var(--hf);letter-spacing:-.05em;margin:0;background:linear-gradient(100deg,#ffd24d 20%,#ffe58a 65%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sc-top p{max-width:640px;color:#d6d3ca;font-size:18px;line-height:1.6;margin:18px 0 0}
+.sc-own{display:inline-flex;gap:8px;align-items:center;margin-top:18px;padding:8px 14px;border-radius:99px;border:1px solid var(--edge-gold);color:#ffe58a;font:600 14px var(--hf)}
+.sc-stage{position:relative;margin:40px 0 18px;height:min(62vh,560px);border-radius:24px;background:radial-gradient(ellipse at 50% 60%,#2a2108,#0a0a0b 70%);border:1px solid var(--edge);overflow:hidden}
+.sc-stage model-viewer{position:absolute;inset:0;width:100%;height:100%;background:transparent;--progress-bar-color:#ffd24d}
+.sc-cap{position:absolute;left:20px;bottom:18px;right:20px;display:flex;justify-content:space-between;gap:12px;align-items:end;pointer-events:none}
+.sc-cap h2{font:700 clamp(22px,3vw,34px)/1 var(--hf);margin:0;color:#fff}.sc-cap p{margin:6px 0 0;color:#cfcabd;font-size:15px;max-width:560px}
+.sc-cap .sc-tag{flex:none;padding:6px 12px;border-radius:99px;background:rgba(0,0,0,.6);color:#ffd24d;font:600 13px var(--mf)}
+.sc-filter{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 16px}
+.sc-filter button{border:1px solid #3a3b40;background:#0d0e11;color:#e8e4da;border-radius:99px;padding:9px 16px;font:600 14px var(--hf);cursor:pointer}
+.sc-filter button[aria-pressed=true]{background:#ffd24d;color:#1a1300;border-color:#ffd24d}
+.sc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.sc-grid button{display:block;width:100%;text-align:left;padding:0;border:1px solid var(--edge);border-radius:18px;background:#0d0e11;color:inherit;cursor:pointer;overflow:hidden}
+.sc-grid button:hover,.sc-grid button[aria-current=true]{border-color:#ffd24d}
+.sc-grid img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:radial-gradient(ellipse at 50% 60%,#211a07,#0a0a0b 72%)}
+.sc-grid span{display:block;padding:10px 12px 12px;font:600 14px/1.25 var(--hf)}.sc-grid small{display:block;color:var(--dim);font:500 12px var(--mf);margin-top:3px}
+.sc-note{margin-top:44px;padding:22px;border-radius:18px;border:1px solid var(--edge);background:#0b0c0e;color:#cfcabd;line-height:1.6}
+.sc-note h3{margin:0 0 8px;color:#fff}.sc-note a{color:#ffd24d}
+@media(max-width:600px){.sc{padding:36px 16px 60px}.sc-grid{grid-template-columns:repeat(2,1fr)}.sc-cap .sc-tag{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Part of bWalletX strip (shared snippet, same on every bWalletX product site; source: bwalletx-site/brand/part-of-bwalletx.html) -->
+<style>
+.bwx-strip{background:#0a0a0b;border-bottom:1px solid rgba(255,210,77,.16);font:500 13px/1 'IBM Plex Sans',system-ui,-apple-system,sans-serif}
+.bwx-strip a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 16px;color:#cfcabd;text-decoration:none;letter-spacing:.01em}
+.bwx-strip svg{width:12px;height:16px;flex:none;display:block}
+.bwx-strip b{color:#ffd24d;font-weight:600}
+.bwx-strip .bwx-go{color:#7c7a73;transition:transform .16s cubic-bezier(.2,.8,.2,1),color .16s}
+.bwx-strip a:hover{color:#f4f1e8}
+.bwx-strip a:hover .bwx-go{color:#ffd24d;transform:translateX(2px)}
+.bwx-strip a:focus-visible{outline:2px solid #ffd24d;outline-offset:-4px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){.bwx-strip .bwx-go{transition:none}}
+</style>
+<aside class="bwx-strip" aria-label="bWalletX"><a href="https://bwalletx.com"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><defs><linearGradient id="bwx-g" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="105"><stop offset="0" stop-color="#FFE58A"/><stop offset=".55" stop-color="#FFD24D"/><stop offset="1" stop-color="#C98F00"/></linearGradient></defs><path fill="url(#bwx-g)" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span>Part of <b>bWalletX</b></span><span class="bwx-go" aria-hidden="true">&rarr;</span></a></aside>
+<!-- /Part of bWalletX strip -->
+<header class="wrap nav">
+  <a class="brand" href="/" aria-label="bModelX home"><img src="/logo.svg" alt="" width="22" height="30"><span><span class="sr">b</span>Model<span class="xw">X</span></span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a class="hide-s" href="/#try">Try it</a>
+    <a class="hide-s" href="/scam-city" aria-current="page">Scam City</a>
+    <a class="hide-s" href="/#status">Status</a>
+    <span data-bwx-connect></span>
+  </nav>
+</header>
+
+<main id="main" class="sc">
+  <div class="sc-top">
+    <h1>Made in<br>Scam City</h1>
+    <p>3D models made for the Scam City game at scammerscartel.com: the buildings, the traffic, the airliner, the greenery and two of the fighters. Turn them, zoom in, and on a phone view them in AR in your own room.</p>
+    <span class="sc-own">Owned by The Bitcoin Corporation Ltd · View only for now</span>
+  </div>
+  <div class="sc-stage">
+    <model-viewer id="scmv" camera-controls auto-rotate auto-rotate-delay="600" rotation-per-second="20deg" ar ar-modes="webxr quick-look" shadow-intensity="1" environment-image="neutral" exposure="1.05" touch-action="pan-y" interaction-prompt="none" alt="A Scam City 3D model"></model-viewer>
+    <div class="sc-cap"><div><h2 id="scname">Loading…</h2><p id="scline"></p></div><span class="sc-tag" id="sctag"></span></div>
+  </div>
+  <div class="sc-filter" id="scfilter" role="group" aria-label="Show"></div>
+  <ul class="sc-grid" id="scgrid"></ul>
+  <div class="sc-note">
+    <h3>How these were made</h3>
+    <p>Each one was made for the game with Tripo (text or image to 3D) from our own prompts and art, then cleaned up and compressed so it loads fast. Models made by other people that the game uses under free licences are credited on <a href="https://scammerscartel.com/credits">scammerscartel.com/credits</a> and aren't shown here.</p>
+    <h3 style="margin-top:18px">Coming</h3>
+    <p>Licences for these models, and paid jobs on bJobsX for 3D artists to improve them. Contracts will be signed in bChatX.</p>
+  </div>
+</main>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/"><img src="/logo.svg" alt="" width="18" height="24"><span><span class="sr">b</span>Model<span class="xw">X</span></span></a>
+      <nav aria-label="Footer">
+        <a href="https://bwalletx.com">bWalletX</a>
+        <a href="https://www.bchatx.com">bChatX</a>
+        <a href="https://bjobsx.com">bJobsX</a>
+        <a href="https://bdrivex.com">bDriveX</a>
+        <a href="https://bwalletx.com/b-family">The b family</a>
+        <a href="https://bwalletx.com/privacy">Privacy</a>
+        <a href="https://bwalletx.com/terms">Terms</a>
+      </nav>
+      <span>By The Bitcoin Corporation Ltd.</span>
+    </div>
+    <p class="disclose">bModelX is run by The Bitcoin Corporation Ltd, registered in England and Wales no. 16735102, Flat 6, 315 Barking Road, London E13 8EE. Part of the bWalletX family.</p>
+  </div>
+</footer>
+<script src="/scam-city.js"></script>
+<script src="https://connect.bwalletx.com/v0.9/connect.js" crossorigin="anonymous"></script>
+<script src="/connect-backup.js"></script>
+<script src="/bwx-connect.js"></script>
+</body>
+</html>

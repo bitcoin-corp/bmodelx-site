@@ -1,0 +1,277 @@
+{
+ "owner": "The Bitcoin Corporation Ltd",
+ "game": "Scam City (scammerscartel.com)",
+ "madeWith": "Made for the game with Tripo (text or image to model) from our own prompts and art, then cleaned up and compressed for the web.",
+ "models": [
+  {
+   "id": "bx-office",
+   "name": "BX Office",
+   "line": "The Cartel's trading floor, a home stage in the game.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/bx-office.glb",
+   "poster": "/models/scam-city/posters/bx-office.webp",
+   "kb": 62
+  },
+  {
+   "id": "cafe",
+   "name": "Caf\u00e9",
+   "line": "A corner caf\u00e9 on the home stages.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/cafe.glb",
+   "poster": "/models/scam-city/posters/cafe.webp",
+   "kb": 629
+  },
+  {
+   "id": "cartel-homes",
+   "name": "Cartel Homes",
+   "line": "The Cartel's houses.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/cartel-homes.glb",
+   "poster": "/models/scam-city/posters/cartel-homes.webp",
+   "kb": 523
+  },
+  {
+   "id": "cregs-dogs",
+   "name": "Creg's Dogs",
+   "line": "The hot-dog stand.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/cregs-dogs.glb",
+   "poster": "/models/scam-city/posters/cregs-dogs.webp",
+   "kb": 838
+  },
+  {
+   "id": "deli",
+   "name": "Deli",
+   "line": "The neighbourhood deli.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/deli.glb",
+   "poster": "/models/scam-city/posters/deli.webp",
+   "kb": 573
+  },
+  {
+   "id": "gas-mart",
+   "name": "Gas Mart",
+   "line": "The corner gas station shop.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/gas-mart.glb",
+   "poster": "/models/scam-city/posters/gas-mart.webp",
+   "kb": 385
+  },
+  {
+   "id": "pawn",
+   "name": "Pawn Shop",
+   "line": "Where scammers cash out.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/pawn.glb",
+   "poster": "/models/scam-city/posters/pawn.webp",
+   "kb": 1449
+  },
+  {
+   "id": "streetwear",
+   "name": "Streetwear",
+   "line": "The clothes shop.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/streetwear.glb",
+   "poster": "/models/scam-city/posters/streetwear.webp",
+   "kb": 594
+  },
+  {
+   "id": "laptop",
+   "name": "Laptop",
+   "line": "Every scam starts here.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/laptop.glb",
+   "poster": "/models/scam-city/posters/laptop.webp",
+   "kb": 324
+  },
+  {
+   "id": "pistol",
+   "name": "Pistol",
+   "line": "A generic prop pistol from the home stages.",
+   "group": "Weapons",
+   "file": "/models/scam-city/pistol.glb",
+   "poster": "/models/scam-city/posters/pistol.webp",
+   "kb": 327
+  },
+  {
+   "id": "six-confirmations",
+   "name": "SIX CONFIRMATIONS",
+   "line": "Scam City's sniper rifle. A generic bolt-action, no brand.",
+   "group": "Weapons",
+   "file": "/models/scam-city/six-confirmations.glb",
+   "poster": "/models/scam-city/posters/six-confirmations.webp",
+   "kb": 339
+  },
+  {
+   "id": "spy-car",
+   "name": "Spy Car",
+   "line": "A grand tourer with its badge painted out.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/spy-car.glb",
+   "poster": "/models/scam-city/posters/spy-car.webp",
+   "kb": 427
+  },
+  {
+   "id": "emergency",
+   "name": "Fire Rescue & EMS",
+   "line": "SCAM CITY FIRE RESCUE Engine 1 and the EMS ambulances.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/emergency.glb",
+   "poster": "/models/scam-city/posters/emergency.webp",
+   "kb": 485
+  },
+  {
+   "id": "garbage-truck",
+   "name": "Garbage Truck",
+   "line": "The city's bin lorry.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/garbage-truck.glb",
+   "poster": "/models/scam-city/posters/garbage-truck.webp",
+   "kb": 575
+  },
+  {
+   "id": "bus",
+   "name": "SCAM CITY TRANSIT Bus",
+   "line": "The traffic's city bus.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/bus.glb",
+   "poster": "/models/scam-city/posters/bus.webp",
+   "kb": 83
+  },
+  {
+   "id": "boxtruck",
+   "name": "FLAMINGO MOVERS",
+   "line": "A box truck in the traffic.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/boxtruck.glb",
+   "poster": "/models/scam-city/posters/boxtruck.webp",
+   "kb": 94
+  },
+  {
+   "id": "van",
+   "name": "SCAMAZON Van",
+   "line": "The delivery van.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/van.glb",
+   "poster": "/models/scam-city/posters/van.webp",
+   "kb": 77
+  },
+  {
+   "id": "semi",
+   "name": "SCAM CITY FREIGHT Semi",
+   "line": "The tractor unit.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/semi.glb",
+   "poster": "/models/scam-city/posters/semi.webp",
+   "kb": 88
+  },
+  {
+   "id": "semitrailer",
+   "name": "Freight Trailer",
+   "line": "The semi's trailer.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/semitrailer.glb",
+   "poster": "/models/scam-city/posters/semitrailer.webp",
+   "kb": 25
+  },
+  {
+   "id": "towtruck",
+   "name": "SCAM CITY TOWING",
+   "line": "The flatbed tow truck.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/towtruck.glb",
+   "poster": "/models/scam-city/posters/towtruck.webp",
+   "kb": 613
+  },
+  {
+   "id": "airliner",
+   "name": "SCAM AIR Airliner",
+   "line": "Scam City International's airliner, in our own parody livery.",
+   "group": "Vehicles",
+   "file": "/models/scam-city/airliner.glb",
+   "poster": "/models/scam-city/posters/airliner.webp",
+   "kb": 271
+  },
+  {
+   "id": "tower",
+   "name": "Control Tower",
+   "line": "The airport's Miami Deco control tower.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/tower.glb",
+   "poster": "/models/scam-city/posters/tower.webp",
+   "kb": 291
+  },
+  {
+   "id": "pump",
+   "name": "PUMP & DUMP GAS Pump",
+   "line": "Our own parody fuel chain's pump.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/pump.glb",
+   "poster": "/models/scam-city/posters/pump.webp",
+   "kb": 300
+  },
+  {
+   "id": "kit-props",
+   "name": "Street Kit",
+   "line": "Mopeds, bins, benches, a skip, pallets, tyres, crates, cones and more. Made for VexVoid, shared with Scam City. Shown unpainted: the game colours each piece.",
+   "group": "Buildings & props",
+   "file": "/models/scam-city/kit-props.glb",
+   "poster": "/models/scam-city/posters/kit-props.webp",
+   "kb": 2253
+  },
+  {
+   "id": "bougainvillea",
+   "name": "Bougainvillea",
+   "line": "Miami greenery.",
+   "group": "Greenery",
+   "file": "/models/scam-city/bougainvillea.glb",
+   "poster": "/models/scam-city/posters/bougainvillea.webp",
+   "kb": 240
+  },
+  {
+   "id": "hedge",
+   "name": "Hedge",
+   "line": "Miami greenery.",
+   "group": "Greenery",
+   "file": "/models/scam-city/hedge.glb",
+   "poster": "/models/scam-city/posters/hedge.webp",
+   "kb": 232
+  },
+  {
+   "id": "pottedpalm",
+   "name": "Potted Palm",
+   "line": "Miami greenery.",
+   "group": "Greenery",
+   "file": "/models/scam-city/pottedpalm.glb",
+   "poster": "/models/scam-city/posters/pottedpalm.webp",
+   "kb": 227
+  },
+  {
+   "id": "seagrape",
+   "name": "Sea Grape",
+   "line": "Miami greenery.",
+   "group": "Greenery",
+   "file": "/models/scam-city/seagrape.glb",
+   "poster": "/models/scam-city/posters/seagrape.webp",
+   "kb": 232
+  },
+  {
+   "id": "rodsirloin",
+   "name": "ROD SIRLOIN",
+   "line": "A fox fighter.",
+   "group": "Characters",
+   "file": "/models/scam-city/rodsirloin.glb",
+   "poster": "/models/scam-city/posters/rodsirloin.webp",
+   "kb": 1978
+  },
+  {
+   "id": "sirbiscuits",
+   "name": "SIR BISCUITS",
+   "line": "A wolf fighter.",
+   "group": "Characters",
+   "file": "/models/scam-city/sirbiscuits.glb",
+   "poster": "/models/scam-city/posters/sirbiscuits.webp",
+   "kb": 1943
+  }
+ ]
+}

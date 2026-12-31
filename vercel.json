@@ -76,6 +76,17 @@
       "has": [
         {
           "type": "host",
+          "value": "studio.bmodelx.com"
+        }
+      ],
+      "destination": "https://bmodelx.com/studio",
+      "permanent": false
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
           "value": "www.bmodelx.com"
         }
       ],

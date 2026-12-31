@@ -166,6 +166,24 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
 .foot nav a:hover{color:var(--ink)}
 .disclose{margin:24px 0 0;color:var(--dim);font-size:13px;max-width:760px}
 </style>
+<style>
+/* The top of the page, in the family style (as bmoneyx.com PR #10, from bofficex-menu/hero/build.py). */
+.bh{--c:#ffd24d;--l:#ffe58a;--k:#1a1300;--h:'Space Grotesk',system-ui,sans-serif;position:relative;overflow:hidden;isolation:isolate;padding:0;background:#000;border:0;border-bottom:1px solid #1c1d21}
+.bh-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:70px 24px 104px;box-sizing:border-box}
+.bh h1{display:flex;align-items:baseline;margin:0;max-width:none;color:var(--c);font:700 clamp(76px,11.3vw,151px)/.86 var(--h);letter-spacing:-.055em;text-transform:none;white-space:nowrap}
+.bh h1 svg{flex:none;width:auto;height:1.07em;margin-right:.03em;translate:0 .1em}
+.bh h1 span{display:block;padding:0 .06em .16em 0;margin-bottom:-.16em;background:linear-gradient(100deg,var(--c) 18%,var(--l) 68%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.bh .bh-line{margin:40px 0 0;max-width:none;color:#f5f3ee;font:700 clamp(32px,3.6vw,46px)/1.04 var(--h);letter-spacing:-.04em}
+.bh .bh-lede{margin:16px 0 28px;max-width:470px;color:#d6d3ca;font-size:18px;line-height:1.6;text-align:left}
+.bh .bh-acts{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.bh .bh-acts a{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:99px;box-sizing:border-box;color:#fff;background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 1px #5b5952;font:700 16px/1 var(--h);letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.bh .bh-acts a:hover{background:#1b1c20}.bh .bh-acts a:first-child{color:var(--k);background:var(--c);box-shadow:0 8px 34px -10px var(--c)}.bh .bh-acts a:first-child:hover{background:var(--l)}
+.bh a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.bh .bh-hint{margin:18px 0 0;max-width:470px;color:#b3b0a6;font-size:14.5px;line-height:1.5;text-align:left}.bh .bh-hint a{color:#fff}
+.bh-art{position:relative;isolation:isolate;align-self:end;margin-top:96px;min-width:0}.bh-art>*{position:relative}
+.bh .bh-b{position:absolute;z-index:-1;left:calc(50% + 96px);top:-96px;width:auto;height:980px;color:var(--c);opacity:.14}.bh-art>.bh-s{display:none}
+@media(max-width:1020px){.bh-in{grid-template-columns:minmax(0,1fr);gap:12px;padding:44px 16px 72px}.bh h1{font-size:clamp(48px,18.6vw,168px)}.bh .bh-line{margin-top:28px}.bh-art{max-width:440px;margin-top:112px}.bh .bh-b{display:none}.bh-art>.bh-s{position:absolute;display:block;z-index:-1;left:0;top:-84px;width:min(100vw,520px);height:auto;color:var(--c);opacity:.14}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -194,25 +212,24 @@ footer{border-top:1px solid #121317;padding:40px 0 56px;color:var(--dim);font-si
 </header>
 
 <main id="main">
-<div class="wrap hero">
-  <div>
-    <p class="eyebrow">3D models · in your wallet</p>
-    <h1><img class="hbl" src="/logo.svg" alt=""><span class="sr">b</span>Model<span class="xw">X</span></h1>
-    <p class="tagline">Your 3D models, <span>on Bitcoin.</span></p>
-    <p class="lede">Open your model here and turn it in your hand. Then mint it in your own bWalletX, signed with your key, and spin it in your wallet.</p>
-    <div class="ctas">
-      <a class="btn btn-gold" href="#try">Try your model</a>
-      <a class="btn btn-ghost" href="https://bwalletx.com/get">Get bWalletX</a>
+<section class="bh" id="top">
+  <svg class="bh-b" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg>
+  <div class="bh-in">
+    <div>
+      <h1 aria-label="bModelX"><svg viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span>ModelX</span></h1>
+      <p class="bh-line">Your 3D models.<br>On Bitcoin.</p>
+      <p class="bh-lede">For people who make 3D models, by hand or with AI. Open your model here and turn it in your hand. Then mint it in your own bWalletX, signed with your key, and spin it in your wallet.</p>
+      <div class="bh-acts"><a href="#try">Try your model</a><a href="https://bwalletx.com/get">Get bWalletX</a></div>
+      <p class="bh-hint">For now bModelX is just for you: nobody else sees your model here, and nothing is uploaded.</p>
     </div>
-    <p class="hint">For now bModelX is just for you: nobody else sees your model here, and nothing is uploaded.</p>
-  </div>
-  <div class="stage" role="img" aria-label="A gold low-poly gem, our own example model, with labels: GLB, glTF or USDZ, and View in AR.">
+    <div class="bh-art"><svg class="bh-s" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><div class="stage" role="img" aria-label="A gold low-poly gem, our own example model, with labels: GLB, glTF or USDZ, and View in AR.">
     <svg class="orbit" viewBox="0 0 440 440" aria-hidden="true" focusable="false"><ellipse cx="220" cy="232" rx="206" ry="62" fill="none" stroke="rgba(255,210,77,.28)" stroke-width="1.2" stroke-dasharray="3 7"/><ellipse cx="220" cy="232" rx="150" ry="40" fill="none" stroke="rgba(255,210,77,.16)" stroke-width="1"/></svg>
     <img class="gem" src="/gem.svg" alt="" width="300" height="300">
     <span class="chip c1"><i></i>GLB · glTF · USDZ</span>
     <span class="chip c2"><i></i>View in AR</span>
+  </div></div>
   </div>
-</div>
+</section>
 
 <section id="try">
   <div class="wrap">

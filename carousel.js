@@ -2,7 +2,7 @@
 (() => {
   const MV_SRC = '/vendor/model-viewer/model-viewer-4.0.0.min.js';
   const MV_SRI = 'sha384-sr9b4Ux0WhAUGclJ0ym0FSY2zSOMmNSn0bP/SA0e6bNCrpn/5W3QL8mm+LdlQMKw';
-  const FEATURED = ['airliner', 'bus', 'spy-car', 'gas-mart', 'towtruck', 'six-confirmations', 'cafe', 'semi', 'tower', 'pawn', 'van', 'bougainvillea', 'emergency', 'streetwear', 'boxtruck', 'deli'];
+  const FEATURED = ['airliner', 'bus', 'spy-car', 'gas-mart', 'towtruck', 'six-confirmations', 'cafe', 'semi', 'tower', 'pawn', 'van', 'bougainvillea', 'streetwear', 'boxtruck', 'deli'];
   const GEM = { gem: true, name: 'bModelX gem', line: 'Our own example model', poster: '/gem.svg' };
   const $ = (id) => document.getElementById(id);
   const mv = $('mcmv'), gem = $('hgem'), track = $('mctrack'), name = $('mcname'), line = $('mcline');
